@@ -1,0 +1,7 @@
+com\mycompany\umataventaquemada\util\ConexionDB.class
+com\mycompany\umataventaquemada\filtro\EncodingFilter.class
+com\mycompany\umataventaquemada\servlet\LogoutServlet.class
+com\mycompany\umataventaquemada\servlet\ProductorServlet.class
+com\mycompany\umataventaquemada\modelo\Productor.class
+com\mycompany\umataventaquemada\dao\ProductorDAO.class
+com\mycompany\umataventaquemada\servlet\LoginServlet.class
